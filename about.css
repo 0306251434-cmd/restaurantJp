@@ -1,0 +1,574 @@
+/* ================= RESET ================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: #0a0a0a;
+
+    color: white;
+
+    line-height: 1.6;
+
+    overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    width: 100%;
+
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    background: rgba(0,0,0,0.45);
+
+    backdrop-filter: blur(8px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+    font-size: 30px;
+
+    font-weight: bold;
+
+    color: #d4a762;
+
+    letter-spacing: 2px;
+}
+
+nav a{
+    color: white;
+
+    text-decoration: none;
+
+    margin-left: 32px;
+
+    position: relative;
+
+    transition: 0.4s ease;
+}
+
+
+nav a:hover{
+    color: #d4a762;
+}
+
+
+
+/* ================= CART ================= */
+
+.cart{
+    position: relative;
+
+    cursor: pointer;
+}
+
+.cart i{
+    font-size: 24px;
+
+    color: #d4a762;
+}
+
+.cart span{
+    position: absolute;
+
+    top: -10px;
+    right: -10px;
+
+    width: 20px;
+    height: 20px;
+
+    border-radius: 50%;
+
+    background: red;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 12px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    width: 100%;
+    height: 100vh;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.65),
+        rgba(0,0,0,0.82)),
+        url("https://noithatanthinhphat.vn/wp-content/uploads/2024/05/thiet-ke-nha-hang-theo-phong-cach-chau-au-5.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay{
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(circle,
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.8));
+}
+
+.hero-content{
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 850px;
+
+    padding: 20px;
+
+    animation:
+        heroZoom 1.5s cubic-bezier(0.22,1,0.36,1);
+}
+
+.hero-content h1{
+    font-size: 68px;
+
+    line-height: 1.3;
+
+    margin-bottom: 24px;
+}
+
+.hero-content p{
+    font-size: 18px;
+
+    color: #d0d0d0;
+
+    line-height: 1.8;
+}
+
+/* ================= ABOUT SECTION ================= */
+
+.about-item{
+    position: relative;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 120px 10%;
+
+    gap: 80px;
+
+    opacity: 0.45;
+
+    transform:
+        scale(0.92)
+        translateY(40px);
+
+    filter: brightness(0.7);
+
+    transition:
+        transform 1s cubic-bezier(0.22,1,0.36,1),
+        opacity 1s ease,
+        filter 1s ease;
+}
+
+/* zigzag */
+
+.about-item.reverse{
+    flex-direction: row-reverse;
+
+    background: #101010;
+}
+
+/* item focus */
+
+.about-item.focus{
+    opacity: 1;
+
+    transform:
+        scale(1.04)
+        translateY(-10px);
+
+    filter: brightness(1);
+}
+
+/* item không focus */
+
+.about-item:not(.focus){
+    transform:
+        scale(0.92)
+        translateY(20px);
+
+    filter: brightness(0.65);
+}
+
+/* glow */
+
+.about-item.focus::after{
+    content: "";
+
+    position: absolute;
+
+    inset: -30px;
+
+    background:
+        radial-gradient(circle,
+        rgba(245,197,66,0.07),
+        transparent 70%);
+
+    z-index: -1;
+
+    animation: glowMove 6s linear infinite;
+}
+
+/* ================= IMAGE ================= */
+
+.about-image{
+    flex: 1;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    position: relative;
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,0.55);
+
+    transition: 0.8s ease;
+}
+
+.about-image img{
+    width: 100%;
+
+    height: 430px;
+
+    object-fit: cover;
+
+    transition:
+        transform 1.2s cubic-bezier(0.22,1,0.36,1),
+        filter 1s ease;
+}
+
+/* hover */
+
+.about-image:hover img{
+    transform: scale(1.08);
+
+    filter:
+        brightness(1.08)
+        contrast(1.05);
+}
+
+/* focus image */
+
+.about-item.focus .about-image img{
+    transform: scale(1.08);
+}
+
+/* ================= CONTENT ================= */
+
+.about-content{
+    flex: 1;
+
+    max-width: 620px;
+
+    transition: 0.8s ease;
+}
+
+.about-content h2{
+    font-size: 48px;
+
+    margin-bottom: 22px;
+
+    line-height: 1.3;
+
+    color: #f5c542;
+
+    transition:
+        transform 0.6s ease,
+        text-shadow 0.6s ease,
+        letter-spacing 0.6s ease;
+}
+
+.about-content p{
+    color: #d0d0d0;
+
+    font-size: 17px;
+
+    line-height: 2;
+
+    margin-bottom: 18px;
+
+    transition: 0.6s ease;
+}
+
+/* text nổi bật */
+
+.about-item.focus .about-content h2{
+    transform: scale(1.05);
+
+    letter-spacing: 1px;
+
+    text-shadow:
+        0 0 18px rgba(245,197,66,0.35);
+}
+
+.about-item.focus .about-content p{
+    transform: scale(1.02);
+
+    color: white;
+}
+
+/* ================= SCROLL REVEAL ================= */
+
+.hidden{
+    opacity: 0;
+
+    filter: blur(8px);
+
+    transform:
+        perspective(1200px)
+        translateY(90px)
+        scale(0.88)
+        rotateX(10deg);
+
+    transition:
+        opacity 1.2s cubic-bezier(0.22,1,0.36,1),
+        transform 1.2s cubic-bezier(0.22,1,0.36,1),
+        filter 1.2s cubic-bezier(0.22,1,0.36,1);
+
+    will-change: transform, opacity, filter;
+}
+
+/* từ trái */
+
+.hidden.left{
+    transform:
+        perspective(1200px)
+        translateX(-140px)
+        translateY(70px)
+        scale(0.88)
+        rotateY(10deg);
+}
+
+/* từ phải */
+
+.hidden.right{
+    transform:
+        perspective(1200px)
+        translateX(140px)
+        translateY(70px)
+        scale(0.88)
+        rotateY(-10deg);
+}
+
+/* show */
+
+.show{
+    opacity: 1;
+
+    filter: blur(0);
+
+    transform:
+        perspective(1200px)
+        translateX(0)
+        translateY(0)
+        scale(1)
+        rotateX(0)
+        rotateY(0);
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    text-align: center;
+
+    padding: 70px 20px;
+
+    background: #050505;
+
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+footer h2{
+    color: #f5c542;
+
+    margin-bottom: 14px;
+
+    font-size: 32px;
+}
+
+footer p{
+    color: #a8a8a8;
+
+    margin-bottom: 20px;
+}
+
+.social-icons{
+    margin-bottom: 18px;
+}
+
+.social-icons i{
+    margin: 0 12px;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: 0.4s ease;
+}
+
+.social-icons i:hover{
+    color: #f5c542;
+
+    transform:
+        translateY(-5px)
+        scale(1.15);
+}
+
+footer span{
+    display: block;
+
+    margin-top: 18px;
+
+    font-size: 13px;
+
+    color: #666;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes heroZoom{
+
+    from{
+        opacity: 0;
+
+        transform:
+            scale(0.8)
+            translateY(80px);
+
+        filter: blur(10px);
+    }
+
+    to{
+        opacity: 1;
+
+        transform:
+            scale(1)
+            translateY(0);
+
+        filter: blur(0);
+    }
+
+}
+
+@keyframes glowMove{
+
+    0%{
+        transform: translateX(-15px);
+    }
+
+    50%{
+        transform: translateX(15px);
+    }
+
+    100%{
+        transform: translateX(-15px);
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction: column;
+
+        gap: 12px;
+
+        padding: 18px 25px;
+    }
+
+    nav a{
+        margin-left: 14px;
+    }
+
+    .hero-content h1{
+        font-size: 42px;
+    }
+
+    .about-item,
+    .about-item.reverse{
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 40px;
+    }
+
+    .about-content{
+        max-width: 100%;
+    }
+
+    .about-content h2{
+        font-size: 34px;
+    }
+
+    .about-image img{
+        height: 300px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .hero-content h1{
+        font-size: 34px;
+    }
+
+    .hero-content p{
+        font-size: 15px;
+    }
+
+    .about-content h2{
+        font-size: 28px;
+    }
+
+    .about-content p{
+        font-size: 15px;
+    }
+
+    .about-image img{
+        height: 230px;
+    }
+
+}
