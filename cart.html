@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant JP - Giỏ Hàng</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="cart.css">
+
+    <!-- ICON -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            Restaurant JP
+
+        </div>
+
+        <a href="menu.html">
+
+            ← Quay Lại Menu
+
+        </a>
+
+    </header>
+
+    <!-- ================= EVENT ================= -->
+
+    <section class="event-section">
+
+        <div class="event-box">
+
+            <div class="event-icon">
+
+                <i class="fa-solid fa-gift"></i>
+
+            </div>
+
+            <div class="event-content">
+
+                <h2>
+                    Event Khai Trương
+                </h2>
+
+                <p>
+                    Nhà hàng mới khai trương nên tất cả món ăn
+                    được giảm ngay <span>10%</span>
+                    dành cho khách hàng.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CART ================= -->
+
+    <section class="cart-container"
+        id="cart-container">
+
+    </section>
+
+    <!-- ================= TOTAL ================= -->
+
+    <section class="bottom-section">
+
+        <div class="total-box">
+
+            <h2>
+
+                Tổng Tiền:
+
+                <span id="total-price">
+
+                    0đ
+
+                </span>
+
+            </h2>
+
+        </div>
+
+        <button class="clear-cart"
+            onclick="clearCart()">
+
+            <i class="fa-solid fa-trash"></i>
+
+            Xóa Toàn Bộ Giỏ Hàng
+
+        </button>
+
+    </section>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        const cartContainer =
+            document.getElementById("cart-container");
+
+        const totalPrice =
+            document.getElementById("total-price");
+
+        let cart =
+            JSON.parse(localStorage.getItem("cart")) || [];
+
+        function renderCart() {
+
+            cartContainer.innerHTML = "";
+
+            let total = 0;
+
+            if (cart.length === 0) {
+
+                cartContainer.innerHTML = `
+
+                    <div class="empty-cart">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <h2>
+                            Giỏ hàng đang trống
+                        </h2>
+
+                    </div>
+
+                `;
+
+                totalPrice.innerText = "0đ";
+
+                return;
+
+            }
+
+            cart.forEach((item, index) => {
+
+                let salePrice =
+                    item.price * 0.9;
+
+                let itemTotal =
+                    salePrice * item.quantity;
+
+                total += itemTotal;
+
+                cartContainer.innerHTML += `
+
+                <div class="cart-item">
+
+                    <img src="${item.image}">
+
+                    <div class="cart-info">
+
+                        <h3>
+                            ${item.name}
+                        </h3>
+
+                        <p class="old-price">
+
+                            ${item.price.toLocaleString()}đ
+
+                        </p>
+
+                        <p class="sale-price">
+
+                            ${salePrice.toLocaleString()}đ
+
+                        </p>
+
+                        <div class="quantity-box">
+
+                            <button onclick="decrease(${index})">
+
+                                -
+
+                            </button>
+
+                            <span>
+
+                                ${item.quantity}
+
+                            </span>
+
+                            <button onclick="increase(${index})">
+
+                                +
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <button class="delete-btn"
+                        onclick="removeItem(${index})">
+
+                        <i class="fa-solid fa-trash"></i>
+
+                    </button>
+
+                </div>
+
+                `;
+
+            });
+
+            totalPrice.innerText =
+                total.toLocaleString() + "đ";
+
+            localStorage.setItem(
+                "cart",
+                JSON.stringify(cart)
+            );
+
+        }
+
+        function increase(index) {
+
+            cart[index].quantity++;
+
+            renderCart();
+
+        }
+
+        function decrease(index) {
+
+            if (cart[index].quantity > 1) {
+
+                cart[index].quantity--;
+
+            }
+
+            renderCart();
+
+        }
+
+        function removeItem(index) {
+
+            cart.splice(index, 1);
+
+            renderCart();
+
+        }
+
+        function clearCart() {
+
+            cart = [];
+
+            localStorage.removeItem("cart");
+
+            renderCart();
+
+        }
+
+        renderCart();
+
+    </script>
+
+</body>
+
+</html>

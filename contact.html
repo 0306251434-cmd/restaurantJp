@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant JP - Liên Hệ</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="contact.css">
+
+    <!-- ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+            Restaurant JP
+        </div>
+
+        <nav>
+
+            <a href="index.html">Trang Chủ</a>
+
+            <a href="menu.html">Thực Đơn</a>
+
+            <a href="about.html">Giới Thiệu</a>
+
+            <a href="booking.html">Đặt Bàn</a>
+
+            <a href="contact.html">Liên Hệ</a>
+
+        </nav>
+
+        <!-- GIỎ HÀNG -->
+
+        <a href="cart.html" class="cart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <span id="cart-count">0</span>
+
+        </a>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>
+                Liên Hệ Với Chúng Tôi
+            </h1>
+
+            <p>
+                Restaurant JP luôn sẵn sàng hỗ trợ và mang đến
+                trải nghiệm tốt nhất dành cho bạn.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact-section">
+
+        <!-- LEFT -->
+
+        <div class="contact-info hidden left">
+
+            <span class="mini-title">
+                Restaurant JP
+            </span>
+
+            <h2>
+                Chúng Tôi Luôn
+                Sẵn Sàng Hỗ Trợ
+            </h2>
+
+            <p>
+                Nếu bạn có bất kỳ câu hỏi hoặc cần hỗ trợ đặt bàn,
+                hãy liên hệ với chúng tôi qua thông tin bên dưới.
+            </p>
+
+            <div class="info-box">
+
+                <div class="info-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+
+                        <h4>Địa Chỉ</h4>
+
+                        <p>
+                            TP. Hồ Chí Minh, Việt Nam
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div>
+
+                        <h4>Số Điện Thoại</h4>
+
+                        <p>
+                            0123 456 789
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <div>
+
+                        <h4>Email</h4>
+
+                        <p>
+                            restaurantjp@gmail.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="contact-form hidden right">
+
+            <h2>Gửi Tin Nhắn</h2>
+
+            <form>
+
+                <div class="input-box">
+
+                    <input type="text" placeholder="Họ và tên">
+
+                    <input type="email" placeholder="Email">
+
+                </div>
+
+                <input type="text" placeholder="Tiêu đề">
+
+                <textarea placeholder="Nhập nội dung..."></textarea>
+
+                <button type="submit">
+
+                    Gửi Tin Nhắn
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MAP ================= -->
+
+    <section class="map-section">
+
+        <h2>
+            Vị Trí Nhà Hàng
+        </h2>
+
+        <div class="map-container">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.71798618353!2d106.62120937480579!3d10.832880489319342!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752bd474138e79%3A0x6948866391a47347!2zUXXDoW4gxIJuIE5o4bqtdCBQaMawxqFuZyBUcmFuZw!5e0!3m2!1svi!2s!4v1779818027712!5m2!1svi!2s"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>Restaurant JP</h2>
+
+        <p>
+            Không Gian Ẩm Thực Sang Trọng
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-facebook-f"></i>
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-tiktok"></i>
+
+        </div>
+
+        <span>
+            © 2026 Restaurant JP
+        </span>
+
+    </footer>
+
+    <!-- ================= JS ================= -->
+
+    <script>
+
+        const hiddenElements =
+            document.querySelectorAll(".hidden");
+
+        const observer =
+            new IntersectionObserver((entries) => {
+
+                entries.forEach((entry) => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("show");
+
+                    }
+
+                });
+
+            });
+
+        hiddenElements.forEach((el) =>
+            observer.observe(el));
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant JP - Giới Thiệu</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="about.css">
+
+    <!-- ICON -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+            Restaurant JP
+        </div>
+
+        <nav>
+
+            <a href="index.html">Trang Chủ</a>
+
+            <a href="menu.html">Thực Đơn</a>
+
+            <a href="#">Giới Thiệu</a>
+
+            <a href="booking.html">Đặt Bàn</a>
+
+            <a href="contact.html">Liên Hệ</a>
+
+        </nav>
+       <a href="cart.html" class="cart">
+
+    <i class="fa-solid fa-bag-shopping"></i>
+
+    <span id="cart-count">0</span>
+
+</a>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>
+                Chúng Tôi Mang Đến <br>
+                Trải Nghiệm Ẩm Thực Tinh Tế
+            </h1>
+
+            <p>
+                Restaurant JP là nơi kết hợp giữa không gian hiện đại,
+                món ăn cao cấp và phong cách phục vụ tận tâm.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTENT ================= -->
+
+    <!-- ITEM 1 -->
+
+    <section class="about-item hidden right">
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200"
+                alt="">
+
+        </div>
+
+        <div class="about-content">
+
+            <h2>Không Gian Sang Trọng</h2>
+
+            <p>
+                Restaurant JP được thiết kế theo phong cách hiện đại,
+                sử dụng tone màu tối kết hợp ánh sáng vàng nhẹ tạo
+                cảm giác ấm áp và cao cấp.
+            </p>
+
+            <p>
+                Không gian được tối ưu để phù hợp cho gia đình,
+                bạn bè hoặc những buổi hẹn quan trọng.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ITEM 2 -->
+
+    <section class="about-item reverse hidden left">
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200"
+                alt="">
+
+        </div>
+
+        <div class="about-content">
+
+            <h2>Ẩm Thực Nhật Bản</h2>
+
+            <p>
+                Chúng tôi lựa chọn nguyên liệu tươi mới mỗi ngày
+                nhằm mang đến chất lượng món ăn tốt nhất.
+            </p>
+
+            <p>
+                Các món ăn đều được chế biến theo phong cách Nhật
+                hiện đại nhưng vẫn giữ được hương vị truyền thống.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ITEM 3 -->
+
+    <section class="about-item hidden right">
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1200"
+                alt="">
+
+        </div>
+
+        <div class="about-content">
+
+            <h2>Phong Cách Phục Vụ</h2>
+
+            <p>
+                Đội ngũ nhân viên luôn ưu tiên trải nghiệm khách hàng
+                với thái độ thân thiện và chuyên nghiệp.
+            </p>
+
+            <p>
+                Restaurant JP mong muốn mang lại cảm giác thoải mái
+                như đang tận hưởng một không gian riêng tư.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ITEM 4 -->
+
+    <section class="about-item reverse hidden left">
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1200"
+                alt="">
+
+        </div>
+
+        <div class="about-content">
+
+            <h2>Trải Nghiệm Đặc Biệt</h2>
+
+            <p>
+                Không chỉ là nơi thưởng thức món ăn,
+                Restaurant JP còn mang đến trải nghiệm
+                thư giãn và tận hưởng.
+            </p>
+
+            <p>
+                Từng chi tiết nhỏ trong không gian và món ăn
+                đều được chăm chút kỹ lưỡng.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>Restaurant JP</h2>
+
+        <p>
+            Không Gian Ẩm Thực Cao Cấp
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-facebook-f"></i>
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-tiktok"></i>
+
+        </div>
+
+        <span>
+            © 2026 Restaurant JP
+        </span>
+
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        const hiddenElements = document.querySelectorAll(".hidden");
+
+        const observer = new IntersectionObserver((entries) => {
+
+            entries.forEach(entry => {
+
+                if(entry.isIntersecting){
+
+                    entry.target.classList.add("show");
+
+                }
+
+            });
+
+        });
+
+        hiddenElements.forEach(el => observer.observe(el));
+
+
+
+        // HIỆU ỨNG NỔI BẬT KHI SCROLL
+
+        const sections = document.querySelectorAll(".about-item");
+
+        window.addEventListener("scroll", () => {
+
+            let center = window.innerHeight / 2;
+
+            sections.forEach(section => {
+
+                const rect = section.getBoundingClientRect();
+
+                const distance = Math.abs(center - rect.top);
+
+                if(distance < 250){
+
+                    section.classList.add("focus");
+
+                }
+                else{
+
+                    section.classList.remove("focus");
+
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>

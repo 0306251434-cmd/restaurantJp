@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant JP - Thực Đơn</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="menu.css">
+
+    <!-- ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+            Restaurant JP
+        </div>
+
+        <nav>
+
+            <a href="index.html">Trang Chủ</a>
+
+            <a href="menu.html">Thực Đơn</a>
+
+            <a href="about.html">Giới Thiệu</a>
+
+            <a href="booking.html">Đặt Bàn</a>
+
+            <a href="contact.html">Liên Hệ</a>
+
+        </nav>
+
+        <!-- GIỎ HÀNG -->
+
+        <a href="cart.html" class="cart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <span id="cart-count">0</span>
+
+        </a>
+    </header>
+
+    <!-- ================= BANNER ================= -->
+
+    <section class="menu-banner">
+
+        <div class="overlay"></div>
+
+        <div class="banner-content">
+
+            <h1>Thực Đơn Nhà Hàng</h1>
+
+            <p>
+                Khám phá những món ăn nổi bật với phong cách hiện đại.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MENU ================= -->
+
+    <section class="menu-section">
+
+        <h2 class="section-title">
+            Món Ăn
+        </h2>
+
+        <div class="menu-container">
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?q=80&w=1200" alt="">
+
+                <div class="menu-info">
+
+                    <h3>Sushi Cao Cấp</h3>
+
+                    <p>
+                        Cá hồi tươi kết hợp cùng nước sốt Nhật Bản đặc biệt.
+                    </p>
+
+                    <span>240.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://www.agdaily.com/wp-content/uploads/2020/09/bg-japanese-wagyu-beef-001-JJukes.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Bò Wagyu</h3>
+
+                    <p>
+                        Thịt bò mềm chuẩn vị Nhật Bản thượng hạng.
+                    </p>
+
+                    <span>390.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://cdn.tgdd.vn/2021/11/CookDish/4-cach-lam-chicken-ramen-mi-ramen-ga-doc-dao-ma-khong-phai-ai-avt-1200x676.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Ramen Hải Sản</h3>
+
+                    <p>
+                        Nước dùng đậm đà cùng hải sản tươi ngon.
+                    </p>
+
+                    <span>210.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://cdn.tgdd.vn/Files/2020/04/13/1248691/tom-su-tempura-ngon-dung-dieu-khong-phai-ai-cung-biet-cach-lam-202202261155222640.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Tôm Tempura</h3>
+
+                    <p>
+                        Tôm chiên giòn ăn kèm nước chấm đặc trưng.
+                    </p>
+
+                    <span>180.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_2_26_638445488465746517_avatar.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Cơm Cà Ri Nhật</h3>
+
+                    <p>
+                        Cà ri đậm vị dùng cùng cơm nóng và gà chiên giòn.
+                    </p>
+
+                    <span>170.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://iamsalad.com/wp-content/uploads/2022/12/cac-loai-rau-an-salad-1.jpg" alt="">
+
+                <div class="menu-info">
+
+                    <h3>Salad Rau Xanh</h3>
+
+                    <p>
+                        Rau củ tươi kết hợp cùng sốt mè rang Nhật Bản.
+                    </p>
+
+                    <span>40.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MENU DRINKS ================= -->
+
+    <section class="menu-section">
+
+        <h2 class="section-title">
+            Thức Uống
+        </h2>
+
+        <div class="menu-container">
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://www.justonecookbook.com/wp-content/uploads/2022/12/Matcha-Latte-4598-I-1.jpg" alt="">
+
+                <div class="menu-info">
+
+                    <h3>MatCha Latte</h3>
+
+                    <p>
+                        Trà xanh Matcha kết hợp cùng sữa tươi Nhật Bản đặc biệt.
+                    </p>
+
+                    <span>69.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://www.sashimihome.com/wp-content/uploads/Tr%C3%A0-Sakura-%C4%91%E1%BB%93-u%E1%BB%91ng-%E1%BB%9F-nh%E1%BA%ADt-b%E1%BA%A3n.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Trà SakuRa</h3>
+
+                    <p>
+                        Trà xanh truyền thống của Nhật Bản với hương vị đặc trưng.
+                    </p>
+
+                    <span>59.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://cdn.shopify.com/s/files/1/0085/1053/7833/articles/StrawberryMatchaLatte_1000x.jpg?v=1623185024"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Strawbery Matcha</h3>
+
+                    <p>
+                        Trà xanh Matcha kết hợp cùng sữa tươi và dâu tây.
+                    </p>
+
+                    <span>89.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://mayruaxecongnghiep.com/wp-content/uploads/2023/05/cong-thuc-lam-tra-hoa-qua-nhiet-doi.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Trà hoa quả</h3>
+
+                    <p>
+                        Trà hoa quả tươi ngon, thanh mát.
+                    </p>
+
+                    <span>80.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://suckhoedoisong.qltns.mediacdn.vn/324455921873985536/2024/8/14/2121767707dcce179f6866d132a2d6a384312f9-1723600454996-1723600455541950721311.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Cà phê Nhật Bản</h3>
+
+                    <p>
+                        Cà phê đặc sản của Nhật Bản với hương vị đậm đà.
+                    </p>
+
+                    <span>60.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://muchdesserts.com/wp-content/uploads/2025/08/Matcha-sakura-latte36-900x1024.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Sakura Matcha Latte </h3>
+
+                    <p>
+                        Trà xanh Matcha kết hợp cùng sữa tươi và hương vị hoa anh đào.
+                    </p>
+
+                    <span>75.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://bizweb.dktcdn.net/100/145/791/products/matcha-kem-muoi.jpg?v=1760077434600" alt="">
+
+                <div class="menu-info">
+
+                    <h3>MatCha Salty Cream</h3>
+
+                    <p>
+                        Trà xanh Matcha kết hợp cùng kem mặn đặc biệt tạo nên hương vị độc đáo.
+                    </p>
+
+                    <span>75.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://sousvide.luxe/wp-content/uploads/2023/04/cold-refreshing-iced-cold-brew-coffee-2023-04-21-23-00-22-utc-scaled.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Cold brew </h3>
+
+                    <p>
+                        Cà phê lạnh được pha chế đặc biệt với hương vị thơm ngon.
+                    </p>
+
+                    <span>55.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MENU TRÁNG MIỆNG ================= -->
+
+    <section class="menu-section">
+
+        <h2 class="section-title">
+            Tráng Miệng
+        </h2>
+
+        <div class="menu-container">
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://yokomatcha.com/cdn/shop/articles/Matcha.Mochi.Recipe.3.png?v=1704312955&width=1100"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Mochi Mochi</h3>
+
+                    <p>
+                        Mochi matcha mềm mại kết hợp cùng lớp kem matcha thơm ngon đậm vị.
+                    </p>
+
+                    <span>50.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://media.cooky.vn/article/s640/cooky-article-fb-cover-b4748.jpg" alt="">
+
+                <div class="menu-info">
+
+                    <h3>Trái cây</h3>
+
+                    <p>
+                        Món tráng miệng tươi ngon, giàu vitamin và sức khỏe.
+                    </p>
+
+                    <span>50.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://www.justonecookbook.com/wp-content/uploads/2022/08/Japanese-Dorayaki-3716.jpg" alt="">
+
+                <div class="menu-info">
+
+                    <h3>Dorayaki</h3>
+
+                    <p>
+                        Bánh dora yaki mềm mại kết hợp cùng lớp kem thơm ngon.
+                    </p>
+
+                    <span>50.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://www.justonecookbook.com/wp-content/uploads/2023/12/Crispy-Taiyaki-4937-I.jpg" alt="">
+
+                <div class="menu-info">
+
+                    <h3>Taiyaki</h3>
+
+                    <p>
+                        Bánh taiyaki mềm mại.
+                    </p>
+
+                    <span>50.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://static.hotdeal.vn/images/1081/1081039/500x500/284002-thuong-thuc-buffet-kem-matcha-100-nhap-khau-tu-nhat-ban-tai-nh-otoko-damashii-aeon-mall-long-bien.jpg"
+                    alt="">
+
+                <div class="menu-info">
+
+                    <h3>Matcha Icream</h3>
+
+                    <p>
+                        Kem matcha mát lạnh, sảng khoái.
+                    </p>
+
+                    <span>50.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <img src="https://d36tnp772eyphs.cloudfront.net/blogs/1/2018/07/Anmitsu.jpg" alt="">
+
+                <div class="menu-info">
+
+                    <h3>Anmitsu</h3>
+
+                    <p>
+                        Món tráng miệng truyền thống của Nhật Bản với hương vị đặc trưng.
+                    </p>
+
+                    <span>70.000đ</span>
+
+                    <div class="order-box">
+
+                        <input type="number" class="quantity" value="1" min="1">
+
+                        <button class="order-btn">
+                            Đặt Món
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= POPUP ================= -->
+
+    <div class="popup" id="popup">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <p>
+            Đã thêm món vào giỏ hàng
+        </p>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>Restaurant JP</h2>
+
+        <p>
+            Không Gian Ẩm Thực Cao Cấp
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-facebook-f"></i>
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-tiktok"></i>
+
+        </div>
+
+        <span>
+            © 2026 Restaurant JP
+        </span>
+
+    </footer>
+
+    <script>
+
+        const buttons = document.querySelectorAll(".order-btn");
+
+        const popup = document.getElementById("popup");
+
+        const cartCount = document.getElementById("cart-count");
+
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        updateCartCount();
+
+        buttons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const card = button.closest(".menu-card");
+
+                const name =
+                    card.querySelector("h3").innerText;
+
+                const priceText =
+                    card.querySelector("span").innerText;
+
+                const price =
+                    parseInt(priceText.replace(/\D/g, ""));
+
+                const image =
+                    card.querySelector("img").src;
+
+                const quantity =
+                    parseInt(
+                        card.querySelector(".quantity").value
+                    );
+
+                const existingItem =
+                    cart.find(item => item.name === name);
+
+                if (existingItem) {
+
+                    existingItem.quantity += quantity;
+
+                } else {
+
+                    cart.push({
+
+                        name,
+                        price,
+                        image,
+                        quantity
+
+                    });
+
+                }
+
+                localStorage.setItem(
+                    "cart",
+                    JSON.stringify(cart)
+                );
+
+                updateCartCount();
+
+                popup.innerHTML = `
+                <i class="fa-solid fa-circle-check"></i>
+                <p>Đã thêm ${quantity} món vào giỏ hàng</p>
+            `;
+
+                popup.classList.add("show");
+
+                setTimeout(() => {
+
+                    popup.classList.remove("show");
+
+                }, 2000);
+
+            });
+
+        });
+
+        function updateCartCount() {
+
+            let total = 0;
+
+            cart.forEach(item => {
+
+                total += item.quantity;
+
+            });
+
+            cartCount.innerText = total;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
